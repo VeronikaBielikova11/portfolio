@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кейс 01 — Стратегія для освітньої компанії</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F9FA}a{color:#101417;text-decoration:none}a:hover{color:#0B7D4D}
+.d{font-family:'Inter Tight',sans-serif;letter-spacing:0.02em}
+.m{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.ph{background:repeating-linear-gradient(135deg,#EDF1F3 0 12px,#E3E8EB 12px 24px)}
+.btn{transition:background .2s,color .2s}.btn:hover{background:#101417!important;color:#F7F9FA!important}
+.rise{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.cagrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 64px}.cacell{border-top:1px solid #101417;padding-top:18px}
+@media (max-width:1100px){.cawrap{grid-template-columns:1fr!important}.caimg{order:0!important}.caimg img{max-width:460px}}
+@media (max-width:560px){.cagrid{grid-template-columns:1fr!important}}
+details summary{cursor:pointer;list-style:none}details summary::-webkit-details-marker{display:none}details[open] .pl{transform:rotate(45deg)}.pl{transition:transform .2s;display:inline-block}
+@media (max-width:1375px){.fx{height:auto!important}.ecard{height:auto!important}.fw{width:auto!important}.fe{display:none!important}.pp{padding-bottom:96px!important}.ecard{margin-left:0!important;margin-right:0!important}.esteps{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))!important}.cstrip{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+@media (max-width:760px){.cacell h3{width:auto!important}.fnd2{border-left:0!important;padding-left:0!important}.fnd2>span{left:0!important}.cstrip{grid-template-columns:repeat(2,minmax(0,1fr))!important}.big{font-size:44px!important}.sec{padding-left:20px!important;padding-right:20px!important}}
+.lsw button{background:transparent;color:#525A60;cursor:pointer;transition:background .2s,color .2s}.lsw button:hover{color:#101417}.lsw button[aria-pressed=true]{background:#101417;color:#F7F9FA}.lsw button:focus-visible{outline:2px solid #0B7D4D;outline-offset:2px}
+</style>
+</helmet>
+<div style="font-family: Inter, sans-serif; color: #101417; background: #F7F9FA; height: 3461px" class="fx">
+
+<nav class="sec" aria-label="{{ a.k0 }}" style="max-width: 1280px; margin: 0 auto; padding: 20px 48px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-bottom: 1px solid #D8DEE2"><a href="Main.dc.html" style="font-weight: 600"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">← Портфоліо</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">← Portfolio</sc-if></a><span class="m" style="color: rgb(82, 90, 96)"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Кейс 01 / 02</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Case 01 / 02</sc-if></span><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px"><div class="lsw" role="group" aria-label="{{ a.lang }}" style="display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid #101417; border-radius: 999px; flex-shrink: 0"><button type="button" lang="uk" aria-pressed="{{ uaOn }}" onClick="{{ toUa }}" style="width: 40px; padding: 10px 0; text-align: center; border: 0; border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; line-height: 1; letter-spacing: 0.06em">UA</button><button type="button" lang="en" aria-pressed="{{ enOn }}" onClick="{{ toEn }}" style="width: 40px; padding: 10px 0; text-align: center; border: 0; border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 500; line-height: 1; letter-spacing: 0.06em">EN</button></div></div></nav>
+
+<header class="sec rise" style="max-width: 1280px; margin: 0 auto; padding: 88px 48px 56px">
+<p class="m" style="margin: 0 0 24px; color: #0B7D4D"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Digital-стратегія · Реальний клієнт&nbsp;</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Digital strategy · Real client&nbsp;</sc-if><span style="letter-spacing: 0.72px">·&nbsp;</span><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Командний проєкт</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Team project</sc-if></p>
+<h1 class="d big" style="margin: 0; font-size: 80px; line-height: .98; font-weight: 600; max-width: 1184px; letter-spacing: 0.01em"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}"><span>Digital-стратегія для компанії з навчання за кордоном</span></sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}"><span>Marketing strategy for a <br>study-abroad agency</span></sc-if></h1>
+<p style="margin: 32px 0 0; font-size: 21px; line-height: 1.55; max-width: 760px; color: #262C30"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Разом із командою ми дослідили аудиторію та конкурентів, оцінили маркетингові канали й підготували digital-стратегію на 6 місяців із рекомендаціями для розвитку бізнесу.</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Together with my team, we researched the audience and competitors, reviewed the marketing channels and put together a 6-month digital strategy with recommendations for growing the business.</sc-if></p>
+<p style="margin: 28px 0 0; display: inline-flex; gap: 12px; align-items: center; padding: 12px 18px; background: #101417; color: #F7F9FA; font-size: 15px"><span style="color: #6EE7A8">★</span><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}"> Викладач визнав нашу фінальну презентацію найкращою в потоці.</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}"> Our teacher named our final presentation the best in the cohort.</sc-if></p>
+</header>
+
+<section class="sec fx" aria-label="{{ a.k1 }}" style="max-width: 1280px; margin: 0 auto; padding: 0 48px 96px">
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); border-top: 1px solid #101417; border-left: 1px solid #D8DEE2">
+<div style="padding: 20px; border-right: 1px solid #D8DEE2; border-bottom: 1px solid #D8DEE2"><dt class="m" style="color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Клієнт</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Client</sc-if></dt><dd style="margin: 8px 0 0; font-size: 16px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Компанія у сфері міжнародної освіти&nbsp;</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">An international education company&nbsp;</sc-if></dd></div>
+<div style="padding: 20px; border-right: 1px solid #D8DEE2; border-bottom: 1px solid #D8DEE2"><dt class="m" style="color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Тип проєкту</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Project type</sc-if></dt><dd style="margin: 8px 0 0; font-size: 16px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Маркетингова стратегія на 6 місяців</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">6-month marketing strategy</sc-if></dd></div>
+<div style="padding: 20px; border-right: 1px solid #D8DEE2; border-bottom: 1px solid #D8DEE2"><dt class="m" style="color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">ФОРМАТ</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Format</sc-if></dt><dd style="margin: 8px 0 0; font-size: 16px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Командний проєкт, Projector</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Team project, Projector</sc-if></dd></div>
+<div style="padding: 20px; border-right: 1px solid #D8DEE2; border-bottom: 1px solid #D8DEE2"><dt class="m" style="color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Коли</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">When</sc-if></dt><dd style="margin: 8px 0 0; font-size: 16px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Листопад - грудень 2026</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">November – December 2026</sc-if></dd></div>
+<div style="padding: 20px; border-right: 1px solid #D8DEE2; border-bottom: 1px solid #D8DEE2"><dt class="m" style="color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Інструменти</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Tools</sc-if></dt><dd style="margin: 8px 0 0; font-size: 16px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}"><span>Similarweb, сайти й відгуки конкурентів</span></sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}"><span>Competitors'&nbsp;sites, Similarweb,&nbsp;reviews</span></sc-if></dd></div>
+<div style="padding: 20px; border-right: 1px solid #D8DEE2; border-bottom: 1px solid #D8DEE2"><dt class="m" style="color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">РЕЗУЛЬТАТ</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Result</sc-if></dt><dd style="margin: 8px 0 0; font-size: 16px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Презентація з рекомендаціями&nbsp;</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">A presentation with recommendations&nbsp;</sc-if></dd></div>
+</dl>
+</section>
+
+<section class="sec" aria-label="{{ a.k2 }}" style="max-width: 1280px; margin: 0 auto; padding: 0 48px 96px">
+<p class="m" style="margin: 0 0 10px; color: #0B7D4D"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">01 · Внесок</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">01 · Contribution</sc-if></p>
+<h2 class="d" style="margin: 0 0 32px; font-size: 44px; font-weight: 600"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Хто що робив</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Who did what</sc-if></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px">
+<div style="background: #0B7D4D; color: #FFFFFF; padding: 32px">
+<p class="m" style="margin: 0 0 16px; color: #E2F7EC"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Моя частина</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">My part</sc-if></p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 17px; line-height: 1.5">
+<li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Брифінг клієнта</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Client briefing</sc-if></li><li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Дослідження 4 конкурентів і компанії-клієнта</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Research on 4 competitors and the client company</sc-if></li><li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Позиціонування та ціннісна пропозиція бренду</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Brand positioning and value proposition</sc-if></li><li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">HTML-макет редизайну головної сторінки</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">HTML mockup of the homepage redesign</sc-if></li><li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Аудит email-розсилок та оновлені прототипи</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Email newsletter audit and updated prototypes</sc-if></li><li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Презентація роботи</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Presenting the work</sc-if></li>
+</ul>
+</div>
+<div style="border: 1px solid #101417; padding: 32px">
+<p class="m" style="margin: 0 0 16px; color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Командна робота</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Teamwork</sc-if></p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 17px; line-height: 1.5; color: #262C30">
+<li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Брифінг клієнта</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Client briefing</sc-if></li><li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Дослідження цільової аудиторії</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Target audience research</sc-if></li><li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Оцінка соцмереж і рекомендації щодо їх розвитку</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Social media review and tips for growing it</sc-if></li><li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Рекомендації з SEO, Google Ads та Meta Ads </sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">SEO, Google Ads and Meta Ads recommendations </sc-if></li><li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Визначення KPI та розподіл бюджету між каналами</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Setting KPIs and splitting the budget across channels</sc-if></li><li><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Презентація роботи</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Presenting the work</sc-if></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section aria-label="{{ a.k3 }}" style="background-color: #E6EDF0; color: #101417; padding: 80px 0; margin-bottom: 96px">
+<div class="sec" style="max-width: 1280px; margin: 0 auto; padding: 0 48px; background-color: #E6EDF0">
+<h2 class="d" style="margin: 0 0 32px; font-size: 44px; line-height: 1.08; font-weight: 600; color: #101417"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Конкурентний аналіз</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Competitor analysis</sc-if></h2>
+<div class="cawrap" style="display: grid; grid-template-columns: 432px minmax(0, 1fr); align-items: center; gap: 32px 64px">
+<ol class="cagrid" aria-label="{{ a.k4 }}" style="min-width: 0; list-style: none; margin: 0; padding: 0">
+<li class="cacell">
+<p class="m" style="margin: 0 0 14px; color: #0B7D4D"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">01 Сайти</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">01 Websites</sc-if></p>
+<h3 class="d" style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.3; color: #101417"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Немає ціннісної пропозиції</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">No value proposition</sc-if></h3>
+<p style="display: flex; gap: 8px; margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}"><span>Сформували ціннісну пропозицію та визначили ключові акценти в комунікації з аудиторією.</span></sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}"><span>Created a value proposition and chose the key points to focus on when talking to the audience.</span></sc-if></p>
+</li>
+<li class="cacell">
+<p class="m" style="margin: 0 0 14px; color: #0B7D4D">02 similarweb</p>
+<h3 class="d" style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.3; color: #101417"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Пошукова реклама працює&nbsp;</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Search ads are working&nbsp;</sc-if></h3>
+<p style="display: flex; gap: 8px; margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: #525A60"><span style="color: rgb(11, 125, 77)"><font color="#525a60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}"><span>Запланували тест пошукової реклами після SEO-оптимізації.</span></sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}"><span>Planned a search ads test after the SEO work.</span></sc-if></font></span><span><br></span></p>
+</li>
+<li class="cacell">
+<p class="m" style="margin: 0 0 14px; color: #0B7D4D"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">03 сайти</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">03 websites</sc-if></p>
+<h3 class="d" style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.3; color: #101417; width: 360px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Конкуренти чітко описують послуги</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Competitors describe their services clearly</sc-if></h3>
+<p style="display: flex; gap: 8px; margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: #525A60"><span style="color: rgb(11, 125, 77)"><font color="#525a60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}"><span>Запропонували чіткіше розписати наповнення основних пакетів.</span></sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}"><span>Suggested spelling out more clearly what’s in the main packages.</span></sc-if></font></span><span><br></span></p>
+</li>
+<li class="cacell">
+<p class="m" style="margin: 0 0 14px; color: #0B7D4D"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">04 відгуки</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">04 reviews</sc-if></p>
+<h3 class="d" style="margin: 0; font-size: 19px; font-weight: 600; line-height: 1.3; color: #101417"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Клієнти цінують менеджера поруч</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Clients value having a manager by their side</sc-if></h3>
+<p style="display: flex; gap: 8px; margin: 12px 0 0; font-size: 15px; line-height: 1.5; color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}"><span>Зробили акцент на персональному супроводі, швидких відповідях і вирішенні питань клієнтів.</span></sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}"><span>Put the focus on personal support, quick replies and solving clients’ problems.</span></sc-if></p>
+</li>
+</ol>
+<div class="caimg" style="min-width: 0; order: -1"><img src="competitor-board-v2.jpg" width="900" height="736" alt="{{ a.k5 }}" style="width: 100%; height: auto; display: block; border-radius: 12px"></div>
+</div>
+</div>
+</section>
+
+<section class="sec fx pp" aria-label="{{ a.k6 }}" style="max-width: 1280px; margin: 0 auto; padding: 0 48px 96px; display: flex; flex-wrap: wrap; gap: 32px 64px; background-color: #F7F9FA">
+<div style="flex: 1 1 320px; min-width: 0; border-top: 4px solid #0B7D4D; padding-top: 24px">
+<p class="m" style="margin: 0 0 10px; color: #0B7D4D"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">02 · Прототип</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">02 · Prototype</sc-if></p>
+<h2 class="d" style="margin: 0; font-size: 44px; line-height: 1.05; font-weight: 600"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Покращення головної сторінки</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Homepage improvements</sc-if></h2>
+<p style="margin: 20px 0 0; font-size: 18px; line-height: 1.65; color: #262C30"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Посилила ціннісну пропозицію, підкреслила переваги компанії та додала блоки для кращого знайомства з її послугами й підходом до роботи у візуальному прототипі оновленої головної сторінки в стилі бренду.</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">In a visual prototype of the new homepage, designed in the brand’s style, I made the value proposition stronger, highlighted the company’s strengths and added sections that help people get to know its services and the way it works.</sc-if></p>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; border-top: 1px solid #101417">
+<div style="display: flex; gap: 28px; align-items: baseline; padding: 24px 0; border-bottom: 1px solid #D8DEE2;">
+<span class="d" style="flex: 0 0 64px; font-size: 40px; font-weight: 600; line-height: 1; position: relative; top: 13px; color: #0B7D4D">01</span>
+<div><p class="d" style="margin: 0; font-size: 22px; font-weight: 600"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Нові блоки</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">New sections</sc-if></p><p style="margin: 8px 0 0; font-size: 16px; line-height: 1.6; color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Додала блоки з перевагами компанії, відеовідгуками студентів, етапами співпраці, FAQ, найближчими вебінарами та pop-up для підписки на email-розсилку.</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">I added sections with the company’s strengths, student video reviews, the steps of working together, FAQ, upcoming webinars and a pop-up to sign up for the newsletter.</sc-if></p></div>
+</div>
+<div style="display: flex; gap: 28px; align-items: baseline; padding: 24px 0; border-bottom: 1px solid #D8DEE2;">
+<span class="d" style="flex: 0 0 64px; font-size: 40px; font-weight: 600; line-height: 1; position: relative; top: 13px; color: #0B7D4D">02</span>
+<div><p class="d" style="margin: 0; font-size: 22px; font-weight: 600"><b><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">UX-покращення</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">UX improvements</sc-if></b></p><p style="margin: 8px 0 0; font-size: 16px; line-height: 1.6; color: #525A60"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Вибудувала послідовність блоків, щоб поступово знайомити користувачів із компанією, її перевагами та процесом співпраці, а також підводити до цільових дій.</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">I put the sections in an order that step by step introduces users to the company, its strengths and how working together looks, and leads them to the key actions.</sc-if></p></div>
+</div>
+<div style="display: flex; gap: 28px; align-items: baseline; padding: 24px 0; border-bottom: 1px solid #D8DEE2;">
+<span class="d" style="flex: 0 0 64px; font-size: 40px; font-weight: 600; line-height: 1; position: relative; top: 13px; color: #0B7D4D">03</span>
+<div><p class="d" style="margin: 0; font-size: 22px; font-weight: 600"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Копірайтинг</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Copywriting</sc-if></p><p class="fw" style="margin: 8px 0 0; font-size: 16px; line-height: 1.6; color: #525A60; width: 701px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Написала тексти з акцентом на цінності, перевагах та експертності компанії.</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">I wrote copy that focuses on the company’s values, strengths and expertise.</sc-if></p></div>
+</div>
+<div class="fe" style="display: none; gap: 28px; align-items: baseline; padding: 24px 0;">
+
+<div></div>
+</div>
+</div>
+</section>
+
+<section aria-label="{{ a.k7 }}" style="color: #101417; background-color: #f7f9fa; padding-bottom: 96px">
+<div class="ecard" style="border-top: 1px solid #101417; border-bottom: 1px solid #101417; padding: 80px 0; background-color: #101417; height: 343px">
+<div class="sec" style="max-width: 1280px; margin: 0 auto; padding: 0 48px">
+<p class="m" style="margin: 0 0 10px; color: #6EE7A8"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">03 · Email-розсилка</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">03 · Email newsletter</sc-if></p>
+<h2 class="d" style="margin: 0 0 48px; font-size: 44px; font-weight: 600; color: #F7F9FA"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Аналіз email-розсилок</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Email newsletter review</sc-if></h2>
+<div class="esteps" style="position: relative; display: grid; grid-template-columns: repeat(3, max-content); justify-content: space-between; gap: 32px 12px">
+<div aria-hidden="true" style="position: absolute; top: 8px; left: 0; right: 0; height: 2px; background: #525A60"></div>
+<div style="position: relative; padding-top: 36px">
+<span style="position: absolute; top: 0; left: 0; width: 18px; height: 18px; border-radius: 50%; background: #6EE7A8; box-shadow: 0 0 0 6px #101417"></span>
+<p class="m" style="margin: 0; color: #6EE7A8"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Крок 1</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Step 1</sc-if></p>
+<p class="d" style="margin: 8px 0 0; font-size: 24px; font-weight: 600; color: #F7F9FA"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Основні проблеми</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Main problems</sc-if></p>
+<p style="margin: 8px 0 0; font-size: 16px; line-height: 1.6; color: #C6CDD1; max-width: 383px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">4-12 посилань і кнопок у кожному листі</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">4–12 links and buttons in every email</sc-if><br><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Надмірний обсяг тексту - понад 600 слів</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Way too much text: over 600 words</sc-if><br><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Відсутність прехедерів</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">No preheaders</sc-if><br><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Повторення інформації в різних листах</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">The same info repeated across emails</sc-if><br></p>
+</div>
+<div style="position: relative; padding-top: 36px">
+<span style="position: absolute; top: 0; left: 0; width: 18px; height: 18px; border-radius: 50%; background: #6EE7A8; box-shadow: 0 0 0 6px #101417"></span>
+<p class="m" style="margin: 0; color: #6EE7A8"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Крок 2</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Step 2</sc-if></p>
+<p class="d" style="margin: 8px 0 0; font-size: 24px; font-weight: 600; color: #F7F9FA"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Рекомендації</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Recommendations</sc-if></p>
+<p style="margin: 8px 0 0; font-size: 16px; line-height: 1.6; color: #C6CDD1; max-width: 383px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Один основний CTA та 1 додаткове посилання</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">One main CTA and 1 extra link</sc-if><br><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Уникати повторень і скоротити листи у 4 рази</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">No repeats, and emails 4 times shorter</sc-if><br><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Додати прехедери до тем листів</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Add preheaders to the subject lines</sc-if><br><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Використовувати більше візуального контенту</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Use more visual content</sc-if></p>
+</div>
+<div style="position: relative; padding-top: 36px">
+<span style="position: absolute; top: 0; left: 0; width: 18px; height: 18px; border-radius: 50%; background: #6EE7A8; box-shadow: 0 0 0 6px #101417"></span>
+<p class="m" style="margin: 0; color: #6EE7A8"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Крок 3</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Step 3</sc-if></p>
+<p class="d" style="margin: 8px 0 0; font-size: 24px; font-weight: 600; color: #F7F9FA"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">План на місяць</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Monthly plan</sc-if></p>
+<p style="margin: 8px 0 0; font-size: 16px; line-height: 1.6; color: #C6CDD1; max-width: 383px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">1-2 листи на тиждень, ~6 листів на місяць.</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">1–2 emails a week, ~6 emails a month.</sc-if><br><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Основний акцент - на щомісячному вебінарі: </sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">The main focus is the monthly webinar: </sc-if><br><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">від корисних статей та анонсу до запису ефіру й запрошення на консультацію.</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">from useful articles and the announcement to the recording and an invite to a consultation.</sc-if></p>
+</div>
+</div>
+
+
+</div>
+</div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="sec fx" style="max-width: 1280px; margin: 0 auto; padding: 0 48px 96px; height: 235px">
+<a class="fx" href="Case-Cinema-Meta-Ads.dc.html" style="display: block; border-top: 1px solid #101417; padding-top: 28px"><span class="m" style="color: rgb(82, 90, 96)"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Наступний проєкт · 02</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Next project · 02</sc-if></span><span class="d" style="display: block; margin-top: 8px; font-size: 44px; font-weight: 600"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Рекламна кампанія для просування в Meta Ads →</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">Promoting early ticket sales with Meta Ads →</sc-if></span></a>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3443}}'>
+const LANG_A_UA = {"lang": "Мова сайту", "k0": "Навігація кейсами", "k1": "Огляд проєкту", "k2": "Мій внесок", "k3": "Схема аналізу конкурентів", "k4": "Що виявили та що запропонували", "k5": "Схема аналізу 4 конкурентів: Продукт, Ціна, Ціннісна пропозиція, Позиціонування, Цільова аудиторія, Рекламні канали, Трафік сайту, Відгуки", "k6": "Прототип сторінки", "k7": "Email-розсилка"};
+const LANG_A_EN = {"lang": "Site language", "k0": "Case navigation", "k1": "Project overview", "k2": "My contribution", "k3": "Competitor analysis board", "k4": "What we found and what we suggested", "k5": "Analysis board for 4 competitors: Product, Price, Value proposition, Positioning, Target audience, Ad channels, Website traffic, Reviews", "k6": "Page prototype", "k7": "Email newsletter"};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { i: 0, lang: (() => { let l = 'en'; try { l = localStorage.getItem('vb-lang') || sessionStorage.getItem('vb-lang') || 'en'; } catch (e) {} return l === 'ua' ? 'ua' : 'en'; })() }; }
+  langVals() {
+    const en = this.state.lang === 'en';
+    return { ua: !en, en, uaOn: en ? 'false' : 'true', enOn: en ? 'true' : 'false', a: en ? LANG_A_EN : LANG_A_UA, toUa: this.toUa, toEn: this.toEn };
+  }
+  setLang(l) {
+    try { localStorage.setItem('vb-lang', l); } catch (e) {}
+    try { sessionStorage.setItem('vb-lang', l); } catch (e) {}
+    if (this.state.lang !== l) this.setState({ lang: l });
+  }
+  toUa = () => this.setLang('ua');
+  toEn = () => this.setLang('en');
+  onLangStore = (ev) => { if (ev.key === 'vb-lang' && (ev.newValue === 'en' || ev.newValue === 'ua') && ev.newValue !== this.state.lang) this.setState({ lang: ev.newValue }); };
+  syncLang() {
+    const en = this.state.lang === 'en';
+    try { document.documentElement.lang = en ? 'en' : 'uk'; document.title = en ? "Case 01 — Strategy for an education company" : "Кейс 01 — Стратегія для освітньої компанії"; } catch (e) {}
+  }
+  componentDidUpdate() { this.syncLang(); }
+  componentWillUnmount() { try { window.removeEventListener('storage', this.onLangStore); } catch (e) {} }
+  componentDidMount() {
+    this.syncLang();
+    try { window.addEventListener('storage', this.onLangStore); } catch (e) {}
+  }
+  renderVals() {
+    const slides = [
+      { short: 'Матриця конкурентів', t: 'Аналіз конкурентів: 4 бренди, 6 критеріїв', who: 'Моя робота', add: 'Слайд: таблиця порівняння конкурентів', why: 'Перш ніж щось радити, треба було зрозуміти, з ким змагається клієнт і де ринок переповнений.', shows: 'Позиціонування, ціни, УТП, канали, відгуки й трафік із Similarweb для кожного конкурента поруч.' },
+      { short: 'SWOT', t: 'SWOT і диференціація', who: 'Моя робота', add: 'Слайд: SWOT', why: 'Щоб перетворити дослідження конкурентів на короткий список переваг, на яких варто будувати.', shows: 'Сильні сторони й прогалини бренду на тлі ринку та можливості для диференціації, що з цього випливають.' },
+      { short: 'Позиціонування', t: 'Позиціонування і ціннісна пропозиція', who: 'Моя робота', add: 'Слайд: позиціонування та ціннісна пропозиція', why: 'Рекомендаціям для кожного каналу потрібна була одна спільна відповідь на питання «чому саме ця компанія?».', shows: 'Для кого бренд, що він обіцяє і чому цій обіцянці можна вірити.' },
+      { short: 'Головна сторінка', t: 'Макет редизайну головної сторінки', who: 'Моя робота', add: 'До / після: поточна головна vs мій макет', why: 'Саме на сайт потрапляє трафік із реклами й пошуку, тож повідомлення мало з’явитися там першим.', shows: 'Клієнтоорієнтовані повідомлення, побудовані на новій ціннісній пропозиції.' },
+      { short: 'Розсилки', t: 'Аудит і прототипи розсилок', who: 'Моя робота', add: 'Прототипи розсилок (і оригінали для порівняння)', why: 'У клієнта вже був email-канал; покращити його дешевше, ніж купувати нову увагу.', shows: 'Що я змінила у структурі, дизайні та змісті і чому.' },
+      { short: 'Канали й бюджет', t: 'План каналів, KPI і бюджет', who: 'Командна робота', add: 'Слайди: SEO, Google Ads, Meta Ads, KPI, бюджет', why: 'Щоб показати, як стратегія працюватиме місяць за місяцем і скільки коштуватиме.', shows: 'Командні рекомендації для кожного каналу з KPI та розподілом бюджету.' }
+    ];
+    const i = this.state.i, n = slides.length;
+    const go = (k) => this.setState({ i: (k + n) % n });
+    return {
+      ...this.langVals(),
+      cur: { ...slides[i], pos: (i + 1) + ' / ' + n },
+      prev: () => go(i - 1), next: () => go(i + 1),
+      slides: slides.map((s, k) => ({ ...s, on: k === i ? 'true' : 'false', pick: () => go(k),
+        style: 'padding: 10px 14px; cursor: pointer; border: 1px solid ' + (k === i ? '#6EE7A8' : '#525A60') + '; background: ' + (k === i ? '#6EE7A8' : 'transparent') + '; color: ' + (k === i ? '#101417' : '#EEF1F3') })),
+    };
+  }
+}
+</script>
+</body>
+</html>
