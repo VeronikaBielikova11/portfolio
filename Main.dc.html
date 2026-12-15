@@ -282,8 +282,10 @@ a{color:#101417;text-decoration:none}a:hover{color:#0B7D4D}
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5600}}'>
 const LANG_A_UA = {"lang": "Мова сайту", "k0": "Головне меню", "k1": "Напрями", "k2": "Мем: песик за ноутбуком питає «як я тут опинилась?»", "k3": "Каченя"};
 const LANG_A_EN = {"lang": "Site language", "k0": "Main menu", "k1": "What I do", "k2": "Meme: a dog at a laptop asking “How did I get here?”", "k3": "Duckling"};
+const urlLang = () => { try { const v = (new URLSearchParams(location.search).get('lang') || '').toLowerCase(); return v === 'ua' || v === 'uk' ? 'ua' : v === 'en' ? 'en' : ''; } catch (e) { return ''; } };
+const putUrlLang = (l) => { try { if (!/^https?:$/.test(location.protocol) || /claude|anthropic/i.test(location.hostname)) return; const u = new URL(location.href); if (u.searchParams.get('lang') === l) return; u.searchParams.set('lang', l); history.replaceState(history.state, '', u.href); } catch (e) {} };
 class Component extends DCLogic {
-  constructor(p) { super(p); this.state = { lang: (() => { let l = 'en'; try { l = localStorage.getItem('vb-lang') || sessionStorage.getItem('vb-lang') || 'en'; } catch (e) {} return l === 'ua' ? 'ua' : 'en'; })() }; }
+  constructor(p) { super(p); this.state = { lang: (() => { let l = urlLang(); if (l) { try { localStorage.setItem('vb-lang', l); } catch (e) {} try { sessionStorage.setItem('vb-lang', l); } catch (e) {} return l; } try { l = sessionStorage.getItem('vb-lang') || localStorage.getItem('vb-lang'); } catch (e) {} return l === 'ua' ? 'ua' : 'en'; })() }; }
   langVals() {
     const en = this.state.lang === 'en';
     return { ua: !en, en, uaOn: en ? 'false' : 'true', enOn: en ? 'true' : 'false', a: en ? LANG_A_EN : LANG_A_UA, toUa: this.toUa, toEn: this.toEn };
@@ -295,9 +297,10 @@ class Component extends DCLogic {
   }
   toUa = () => this.setLang('ua');
   toEn = () => this.setLang('en');
-  onLangStore = (ev) => { if (ev.key === 'vb-lang' && (ev.newValue === 'en' || ev.newValue === 'ua') && ev.newValue !== this.state.lang) this.setState({ lang: ev.newValue }); };
+  onLangStore = (ev) => { if (!urlLang() && ev.key === 'vb-lang' && (ev.newValue === 'en' || ev.newValue === 'ua') && ev.newValue !== this.state.lang) this.setState({ lang: ev.newValue }); };
   syncLang() {
     const en = this.state.lang === 'en';
+    putUrlLang(this.state.lang);
     try { document.documentElement.lang = en ? 'en' : 'uk'; document.title = en ? "Veronika Bielikova — portfolio" : "Вероніка Бєлікова — портфоліо"; } catch (e) {}
   }
   componentDidUpdate() { this.syncLang(); }
