@@ -127,7 +127,7 @@ a{color:#101417;text-decoration:none}a:hover{color:#0B7D4D}
 <div class="sec" style="max-width: 1280px; margin: 0 auto; padding: 64px 48px; display: flex; flex-wrap: wrap; gap: 48px 56px">
 <div style="flex: 0 1 418px; min-width: 0">
 <p class="m" style="margin: 0 0 20px; color: #6EE7A8"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Про мене</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">About me</sc-if></p>
-<h2 class="abm" style="margin: 0 0 0 -40px; width: 458px"><img src="meme-dog-laptop-4.jpg" alt="{{ a.k2 }}" width="840" height="739" style="display: block; width: 100%; height: auto"></h2>
+<h2 class="abm" style="margin: 0 0 0 -40px; width: 474px; height: 426px"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}"><img src="meme-dog-laptop-4.jpg" alt="{{ a.k2 }}" width="840" height="739" style="display: block; width: 100%; height: auto"></sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}"><img src="meme-dog-laptop-4-en.jpg" alt="{{ a.k2 }}" width="840" height="739" style="display: block; width: 100%; height: auto"></sc-if></h2>
 </div>
 <div class="abt" style="flex: 1 1 520px; min-width: 0; padding-top: 38px; display: flex; flex-direction: column; gap: 20px; font-size: 18px; line-height: 1.65; color: #C6CDD1">
 <p style="margin: 0"><sc-if value="{{ ua }}" hint-placeholder-val="{{ false }}">Мій шлях почався з фотографії: я два роки займалась нею та просувала свої послуги в Instagram за допомогою Meta Ads. Не все складалось так, як хотілось: реклама приводила людей, але в мене не виходило перетворити це на стабільний потік замовлень. Проте я винесла дещо корисне для себе: недостатньо лише рекламувати послуги - важливо мати і вміти подавати чітку цінність, яка вирізнятиме бренд серед інших і даватиме людям причину обрати саме його.</sc-if><sc-if value="{{ en }}" hint-placeholder-val="{{ true }}">My journey started with photography: for two years I worked as a photographer and promoted my services on Instagram with Meta Ads. Things didn’t go quite the way I hoped: the ads brought people in, but I couldn’t turn that into a steady flow of bookings. Still, I learned something important: just advertising your services isn’t enough. You need clear value, and you need to know how to show it, so your brand stands out and people have a reason to choose it.</sc-if></p>
@@ -281,7 +281,7 @@ a{color:#101417;text-decoration:none}a:hover{color:#0B7D4D}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5600}}'>
 const LANG_A_UA = {"lang": "Мова сайту", "k0": "Головне меню", "k1": "Напрями", "k2": "Мем: песик за ноутбуком питає «як я тут опинилась?»", "k3": "Каченя"};
-const LANG_A_EN = {"lang": "Site language", "k0": "Main menu", "k1": "What I do", "k2": "Meme: a dog at a laptop asking “how did I end up here?”", "k3": "Duckling"};
+const LANG_A_EN = {"lang": "Site language", "k0": "Main menu", "k1": "What I do", "k2": "Meme: a dog at a laptop asking “How did I get here?”", "k3": "Duckling"};
 class Component extends DCLogic {
   constructor(p) { super(p); this.state = { lang: (() => { let l = 'en'; try { l = localStorage.getItem('vb-lang') || sessionStorage.getItem('vb-lang') || 'en'; } catch (e) {} return l === 'ua' ? 'ua' : 'en'; })() }; }
   langVals() {
