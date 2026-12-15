@@ -181,8 +181,8 @@ details summary{cursor:pointer;list-style:none}details summary::-webkit-details-
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3443}}'>
-const LANG_A_UA = {"lang": "Мова сайту", "k0": "Навігація кейсами", "k1": "Огляд проєкту", "k2": "Мій внесок", "k3": "Схема аналізу конкурентів", "k4": "Що виявили та що запропонували", "k5": "Схема аналізу 4 конкурентів: Продукт, Ціна, Ціннісна пропозиція, Позиціонування, Цільова аудиторія, Рекламні канали, Трафік сайту, Відгуки", "k6": "Прототип сторінки", "k7": "Email-розсилка"};
-const LANG_A_EN = {"lang": "Site language", "k0": "Case navigation", "k1": "Project overview", "k2": "My contribution", "k3": "Competitor analysis board", "k4": "What we found and what we suggested", "k5": "Analysis board for 4 competitors: Product, Price, Value proposition, Positioning, Target audience, Ad channels, Website traffic, Reviews", "k6": "Page prototype", "k7": "Email newsletter"};
+const LANG_A_UA = {"lang": "Мова сайту", "k0": "Навігація кейсами", "k1": "Огляд проєкту", "k2": "Мій внесок", "k3": "Схема аналізу конкурентів", "k4": "Що виявили та що запропонували", "k5": "Схема аналізу 4 конкурентів: продукт, ціна, цінність, позиціонування, аудиторія, канали, відвідуваність сайту, відгуки", "k6": "Прототип сторінки", "k7": "Email-розсилка"};
+const LANG_A_EN = {"lang": "Site language", "k0": "Case navigation", "k1": "Project overview", "k2": "My contribution", "k3": "Competitor analysis board", "k4": "What we found and what we suggested", "k5": "Analysis board for 4 competitors: product, price, value, positioning, audience, channels, website visits, reviews", "k6": "Page prototype", "k7": "Email newsletter"};
 class Component extends DCLogic {
   constructor(p) { super(p); this.state = { i: 0, lang: (() => { let l = 'en'; try { l = localStorage.getItem('vb-lang') || sessionStorage.getItem('vb-lang') || 'en'; } catch (e) {} return l === 'ua' ? 'ua' : 'en'; })() }; }
   langVals() {
